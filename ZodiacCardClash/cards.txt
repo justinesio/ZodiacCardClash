@@ -1,0 +1,38 @@
+﻿Rat,FIRE,150,70,5,Jade,true,F-RAT01,HuoShu,Blazing Scurry
+Rat,EARTH,110,60,4,Gold,false,E-RAT01,None,None
+Rat,WATER,105,55,3,Silk,false,W-RAT01,None,None
+Ox,EARTH,180,75,5,Jade,true,E-OX01,Niu Mowang,Mountain Crush
+Ox,METAL,140,65,4,Cinnabar,false,M-OX01,None,None
+Ox,WOOD,130,60,3,Bronze,false,WD-OX01,None,None
+Tiger,METAL,160,80,5,Jade,true,M-TIG01,Bai Hu,Metal Shred
+Tiger,FIRE,145,75,4,Gold,false,F-TIG01,None,None
+Tiger,EARTH,135,70,3,Silk,false,E-TIG01,None,None
+Rabbit,WOOD,140,65,5,Jade,true,WD-RAB01,Yutu,Moon Dust
+Rabbit,WATER,120,60,4,Gold,false,W-RAB01,None,None
+Rabbit,EARTH,115,55,3,Bronze,false,E-RAB01,None,None
+Dragon,WATER,200,85,5,Jade,true,W-DRG01,Qing Long,Azure Tsunami
+Dragon,WATER,210,85,5,Jade,true,W-DRG02,Ao Guang (East Sea),Ocean Command
+Dragon,FIRE,190,80,5,Jade,true,F-DRG01,Ao Qin (South Sea),Inferno Breath
+Dragon,METAL,185,82,5,Jade,true,M-DRG01,Ao Run (West Sea),Iron Scale
+Dragon,WATER,195,78,5,Jade,true,W-DRG03,Ao Shun (North Sea),Abyssal Vortex
+Snake,EARTH,145,70,5,Jade,true,E-SNK01,Bai Suzhen,White Venom
+Snake,WATER,130,65,4,Gold,false,W-SNK01,None,None
+Snake,WOOD,125,60,3,Bronze,false,WD-SNK01,None,None
+Horse,FIRE,155,75,5,Jade,true,F-HRS01,Chi Tu,Crimson Gallop
+Horse,WATER,140,70,4,Cinnabar,false,W-HRS01,None,None
+Horse,METAL,130,65,3,Silk,false,M-HRS01,None,None
+Goat,EARTH,150,65,5,Jade,true,E-GOT01,Xie Shi,Justice Horn
+Goat,WOOD,130,60,4,Gold,false,WD-GOT01,None,None
+Goat,FIRE,125,55,3,Bronze,false,F-GOT01,None,None
+Monkey,WOOD,160,80,5,Jade,true,WD-MNK01,Sun Wukong,Staff Slam
+Monkey,FIRE,140,75,4,Cinnabar,false,F-MNK01,None,None
+Monkey,METAL,130,70,3,Silk,false,M-MNK01,None,None
+Rooster,FIRE,140,70,5,Jade,true,F-RST01,Maori Xingguan,Solar Crow
+Rooster,METAL,130,65,4,Gold,false,M-RST01,None,None
+Rooster,WOOD,120,60,3,Bronze,false,WD-RST01,None,None
+Dog,METAL,155,75,5,Jade,true,M-DOG01,Tian Gou,Moon Eater
+Dog,EARTH,135,70,4,Cinnabar,false,E-DOG01,None,None
+Dog,WATER,125,65,3,Silk,false,W-DOG01,None,None
+Pig,EARTH,170,70,5,Jade,true,E-PIG01,Zhu Bajie,Gluttony Rake
+Pig,WATER,140,65,4,Gold,false,W-PIG01,None,None
+Pig,WOOD,130,60,3,Bronze,false,WD-PIG01,None,None
